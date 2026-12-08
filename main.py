@@ -22,7 +22,24 @@ def resolve_output_path():
     return "/output/entry.txt"
 
 
+def check_joke(text):
+    """Refuse to emit a joke that would break the one-liner contract.
+
+    The entry must be a single non-empty joke of 1-280 characters once
+    encoded as UTF-8. Anything else is a bug in the constant above,
+    so fail loudly instead of writing a bad entry.
+    """
+    encoded = text.encode("utf-8")
+    if not text.strip():
+        raise SystemExit("error: joke is blank or whitespace-only")
+    if not 1 <= len(encoded) <= 280:
+        raise SystemExit(
+            "error: joke is %d bytes encoded as UTF-8, outside 1-280" % len(encoded)
+        )
+
+
 def main():
+    check_joke(JOKE)
     path = resolve_output_path()
     directory = os.path.dirname(path)
     if directory:

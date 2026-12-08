@@ -1,4 +1,4 @@
-# The Office One-Liner Open
+# office-oneliner-20261208
 
 [![make.fun · u-anhtan7d123-the-office-one-liner-open-0f603e8f](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f)
 [![rank](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/freysiatiara/office-oneliner-20261208/rank.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f/leaderboard)
